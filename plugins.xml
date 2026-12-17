@@ -1,0 +1,5 @@
+<library path="acre_core">
+  <class type="acre_core::Unicycle" base_class_type="acre_core::DynamicsModel">
+    <description>Unicycle model (v, omega) that uses feedback linearization.</description>
+  </class>
+</library>
